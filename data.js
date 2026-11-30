@@ -61,11 +61,11 @@ const SITES = {
                 "150": 188.75
             },
             "access": {
-                "25": 41.54,
-                "50": 71.54,
-                "75": 78.46,
-                "100": 140.08,
-                "150": 255.69
+                "25": 50.31,
+                "50": 79.62,
+                "75": 100.38,
+                "100": 140.77,
+                "150": 251.08
             },
             "urban": {
                 "10": 25.73,
@@ -78,18 +78,18 @@ const SITES = {
                 "150": 158
             },
             "safestore": {
-                "25": 64.99,
-                "50": 90.49,
-                "75": 154.99,
+                "25": 71.99,
+                "50": 90.99,
+                "75": 155.49,
                 "100": 137.49,
-                "150": 223.49
+                "150": 233.49
             },
             "bigyellow": {
                 "25": 39.3,
                 "50": 66,
                 "75": 83.7,
                 "100": 105.9,
-                "150": 198
+                "150": 176.1
             }
         },
         "currentDeals": {
@@ -103,11 +103,11 @@ const SITES = {
             },
             "access": {
                 "active": true,
-                "text": "50% off your first 8 weeks",
+                "text": "50% off your first 13 weeks",
                 "discountPct": 50,
-                "maxWeeks": 8,
-                "firstSeen": "2026-10-12",
-                "lastSeen": "2026-11-23"
+                "maxWeeks": 13,
+                "firstSeen": "2026-10-26",
+                "lastSeen": "2026-11-30"
             },
             "urban": {
                 "active": true,
@@ -123,15 +123,15 @@ const SITES = {
                 "discountPct": 50,
                 "maxWeeks": 8,
                 "firstSeen": "2026-10-26",
-                "lastSeen": "2026-11-23"
+                "lastSeen": "2026-11-30"
             },
             "bigyellow": {
                 "active": true,
-                "text": "Half price opening offer for first 8 weeks; ongoing includes 20% discount",
-                "discountPct": 20,
+                "text": "Half price offer: first 8 weeks",
+                "discountPct": 0,
                 "maxWeeks": 8,
-                "firstSeen": "2026-11-23",
-                "lastSeen": "2026-11-23"
+                "firstSeen": "2026-11-30",
+                "lastSeen": "2026-11-30"
             }
         },
         "priceHistory": [
@@ -11020,6 +11020,49 @@ const SITES = {
                         "150": 198
                     }
                 }
+            },
+            {
+                "date": "2026-11-30",
+                "prices": {
+                    "metro": {
+                        "25": 46.75,
+                        "50": 78.5,
+                        "75": 101.25,
+                        "100": 123.75,
+                        "150": 188.75
+                    },
+                    "access": {
+                        "25": 50.31,
+                        "50": 79.62,
+                        "75": 100.38,
+                        "100": 140.77,
+                        "150": 251.08
+                    },
+                    "urban": {
+                        "10": 25.73,
+                        "25": 49.24,
+                        "35": 56.93,
+                        "50": 70.55,
+                        "75": 88.39,
+                        "100": 112.76,
+                        "125": 127.83,
+                        "150": 158
+                    },
+                    "safestore": {
+                        "25": 71.99,
+                        "50": 90.99,
+                        "75": 155.49,
+                        "100": 137.49,
+                        "150": 233.49
+                    },
+                    "bigyellow": {
+                        "25": 39.3,
+                        "50": 66,
+                        "75": 83.7,
+                        "100": 105.9,
+                        "150": 176.1
+                    }
+                }
             }
         ],
         "priceChanges": [
@@ -12380,6 +12423,76 @@ const SITES = {
                 "size": 150,
                 "oldPrice": 249.92,
                 "newPrice": 255.69
+            },
+            {
+                "date": "2026-11-30",
+                "provider": "bigyellow",
+                "size": 150,
+                "oldPrice": 198,
+                "newPrice": 176.1
+            },
+            {
+                "date": "2026-11-30",
+                "provider": "safestore",
+                "size": 25,
+                "oldPrice": 64.99,
+                "newPrice": 71.99
+            },
+            {
+                "date": "2026-11-30",
+                "provider": "safestore",
+                "size": 50,
+                "oldPrice": 90.49,
+                "newPrice": 90.99
+            },
+            {
+                "date": "2026-11-30",
+                "provider": "safestore",
+                "size": 75,
+                "oldPrice": 154.99,
+                "newPrice": 155.49
+            },
+            {
+                "date": "2026-11-30",
+                "provider": "safestore",
+                "size": 150,
+                "oldPrice": 223.49,
+                "newPrice": 233.49
+            },
+            {
+                "date": "2026-11-30",
+                "provider": "access",
+                "size": 25,
+                "oldPrice": 41.54,
+                "newPrice": 50.31
+            },
+            {
+                "date": "2026-11-30",
+                "provider": "access",
+                "size": 50,
+                "oldPrice": 71.54,
+                "newPrice": 79.62
+            },
+            {
+                "date": "2026-11-30",
+                "provider": "access",
+                "size": 75,
+                "oldPrice": 78.46,
+                "newPrice": 100.38
+            },
+            {
+                "date": "2026-11-30",
+                "provider": "access",
+                "size": 100,
+                "oldPrice": 140.08,
+                "newPrice": 140.77
+            },
+            {
+                "date": "2026-11-30",
+                "provider": "access",
+                "size": 150,
+                "oldPrice": 255.69,
+                "newPrice": 251.08
             }
         ],
         "dealsHistory": [
@@ -12597,14 +12710,14 @@ const SITES = {
                 "provider": "safestore",
                 "text": "50% off for the first 8 weeks",
                 "firstSeen": "2026-10-26",
-                "lastSeen": "2026-11-23",
+                "lastSeen": "2026-11-30",
                 "active": true
             },
             {
                 "provider": "access",
                 "text": "50% off your first 13 weeks",
                 "firstSeen": "2026-10-26",
-                "lastSeen": "2026-10-26",
+                "lastSeen": "2026-11-30",
                 "active": true
             },
             {
@@ -12627,6 +12740,13 @@ const SITES = {
                 "firstSeen": "2026-11-23",
                 "lastSeen": "2026-11-23",
                 "active": true
+            },
+            {
+                "provider": "bigyellow",
+                "text": "Half price offer: first 8 weeks",
+                "firstSeen": "2026-11-30",
+                "lastSeen": "2026-11-30",
+                "active": true
             }
         ],
         "scrapeStatus": {
@@ -12638,7 +12758,7 @@ const SITES = {
             },
             "access": {
                 "status": "ok",
-                "lastSuccess": "2026-11-23",
+                "lastSuccess": "2026-11-30",
                 "pricesFound": 5,
                 "message": "Weekly real-Chrome check (5/5 sizes)"
             },
@@ -12650,13 +12770,13 @@ const SITES = {
             },
             "safestore": {
                 "status": "ok",
-                "lastSuccess": "2026-11-23",
+                "lastSuccess": "2026-11-30",
                 "pricesFound": 5,
                 "message": "Weekly real-Chrome check (5/5 sizes)"
             },
             "bigyellow": {
                 "status": "ok",
-                "lastSuccess": "2026-11-23",
+                "lastSuccess": "2026-11-30",
                 "pricesFound": 5,
                 "message": "Weekly real-Chrome check (5/5 sizes)"
             }
